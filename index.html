@@ -33,6 +33,10 @@
     .spec { color: #a0a0a0; font: .69rem/1.8 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .09em; margin: 0; }
     .footer-note { color: #a0a0a0; font-size: .75rem; line-height: 1.6; margin: 9px 0 0; }
     @media (max-width: 360px) { body { padding-inline: 16px; } .mark { width: 85px; height: 85px; } .divider { margin-block: 28px; } }
+    .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; font-size: .84rem; }
+    .footer-links a { color: var(--lime); text-decoration: none; padding: 5px 3px; }
+    .footer-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .footer-links a:focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; border-radius: 2px; }
   </style>
 </head>
 <body>
@@ -54,6 +58,10 @@
   <footer>
     <p class="spec">480 VAC &middot; 3 PHASE &middot; SAE 5W-20</p>
     <p class="footer-note">Established 2026 &middot; No unauthorized squeaking.</p>
+    <nav class="footer-links" aria-label="Website information">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </nav>
   </footer>
 </body>
 </html>
