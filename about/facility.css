@@ -1,0 +1,23 @@
+body{--bg:#151812;--line:#414637;--lime:#efcb80}
+h1{font-size:clamp(1.65rem,6.9vw,3.94rem);letter-spacing:-.04em;line-height:1.1}
+.stamp{margin:36px 0 14px}
+.status{color:#c3f676;font:bold .87rem/1.55 monospace;letter-spacing:.075em;margin-top:14px}
+img{display:block;width:100%;height:auto;margin:16px auto 24px;border:1px solid var(--line)}
+.warning,.plate,.panel,.paper{padding:clamp(18px,4vw,36px);margin:18px 0;border-radius:5px}
+.warning{text-align:center;background:#e9be62;color:#19160e;font-size:.9rem;font-weight:900;outline:2px solid #19160e;outline-offset:-6px}
+.plate,.panel{font-family:ui-monospace,monospace;border:2px solid #746e55;box-shadow:inset 0 1px 4px #fff4,0 6px 16px #0005}
+.plate{color:#211b12;background-color:#d1b985;padding-block:34px}
+.plate:before,.plate:after{content:"";display:block}
+.plate{position:relative;isolation:isolate}
+.plate:before{position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(172deg,#2316000b 0 1px,transparent 1px 5px),linear-gradient(118deg,#bb975a,#eee1b7 46%,#be9d62)}
+.plate:after{position:absolute;inset:8px;pointer-events:none;background:radial-gradient(circle,#393528 0 3px,#d5c193 4px,#554732 5px,transparent 6px) 0 0/14px 14px space;mask:linear-gradient(#000 0 0) 0 0/14px 14px no-repeat,linear-gradient(#000 0 0) 100% 0/14px 14px no-repeat,linear-gradient(#000 0 0) 0 100%/14px 14px no-repeat,linear-gradient(#000 0 0) 100% 100%/14px 14px no-repeat}
+.plate strong{font-size:clamp(1.35rem,5vw,2.4rem);letter-spacing:.025em}
+.plate dt,.panel dt{font:inherit;color:inherit;padding-top:9px;border-top:1px solid #1b150e55}
+.panel dt{color:#bebfaf;border-color:#ffffff30}
+.plate dd,.panel dd{font-weight:800;margin-bottom:10px}
+.panel{background:#0f110f}
+.paper{background:#e6dec5;color:#181914}
+.paper h3{font-size:1.45rem;line-height:1.25;border-top:4px solid;padding-top:15px}
+.paper small{display:block;margin-top:15px}
+details .copy{padding:10px 0 20px}
+@media(min-width:540px){.plate dl,.panel dl{display:grid;grid-template-columns:1fr 1fr}.plate dd,.panel dd{margin:0;text-align:right;padding:9px 0;border-top:1px solid #1b150e55}.panel dd{border-color:#ffffff30}}

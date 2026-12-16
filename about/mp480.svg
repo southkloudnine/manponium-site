@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1190" viewBox="0 0 900 1190" role="img" aria-labelledby="title">
+<title id="title">МАНПОНИЗАТОР МП-480 · Power and control scheme · NOT FOR FIELD WIRING</title>
+<rect width="900" height="1190" fill="#efe9d2"/>
+<g stroke="#192f3e" stroke-width="2" fill="none">
+<rect x="18" y="18" width="864" height="1154" stroke-width="4"/><rect x="27" y="27" width="846" height="1136"/>
+<path d="M27 125H873M27 620H873M27 870H873M27 1050H873M27 1100H873M570 1100V1163"/>
+<path d="M172 287H728M172 415H728M172 543H728" stroke-dasharray="8 6"/>
+</g><g fill="#192f3e" font-family="monospace" font-weight="bold">
+<text x="50" y="68" text-anchor="start" font-size="30">МАНПОНИЗАТОР МП-480</text>
+<text x="50" y="103" text-anchor="start" font-size="24">POWER AND CONTROL SCHEME</text>
+<text x="658" y="74" text-anchor="start" font-size="26">MP480-E-001</text>
+<text x="50" y="165" text-anchor="start" font-size="21">480 VAC   /   3 PH     ·     MAIN SUPPLY</text>
+<rect x="43" y="182" width="258" height="44" fill="none" stroke="#192f3e"/><text x="172" y="210" text-anchor="middle" font-size="15">Main disconnect</text>
+<rect x="321" y="182" width="258" height="44" fill="none" stroke="#192f3e"/><text x="450" y="210" text-anchor="middle" font-size="15">Control transformer</text>
+<rect x="599" y="182" width="258" height="44" fill="none" stroke="#192f3e"/><text x="728" y="210" text-anchor="middle" font-size="15">Auxiliary lubrication pump</text>
+<circle cx="172" cy="287" r="33" fill="#efe9d2" stroke="#192f3e" stroke-width="2"/><text x="172" y="298" text-anchor="middle" font-size="32">M</text>
+<text x="172" y="345" text-anchor="middle" font-size="18">MTR-1</text>
+<text x="48" y="653" text-anchor="start" font-size="16">MTR-1 — Main Manponization Rotor</text>
+<circle cx="450" cy="287" r="33" fill="#efe9d2" stroke="#192f3e" stroke-width="2"/><text x="450" y="298" text-anchor="middle" font-size="32">S</text>
+<text x="450" y="345" text-anchor="middle" font-size="18">LS-1</text>
+<text x="48" y="677" text-anchor="start" font-size="16">LS-1 — Lubrication Status Switch</text>
+<circle cx="728" cy="287" r="33" fill="#efe9d2" stroke="#192f3e" stroke-width="2"/><text x="728" y="298" text-anchor="middle" font-size="32">P</text>
+<text x="728" y="345" text-anchor="middle" font-size="18">BPS-1</text>
+<text x="48" y="701" text-anchor="start" font-size="16">BPS-1 — Ball Pressure Sensor</text>
+<circle cx="172" cy="415" r="33" fill="#efe9d2" stroke="#192f3e" stroke-width="2"/><text x="172" y="426" text-anchor="middle" font-size="32">W</text>
+<text x="172" y="473" text-anchor="middle" font-size="18">WSD-1</text>
+<text x="48" y="725" text-anchor="start" font-size="16">WSD-1 — Weak Sauce Detector</text>
+<circle cx="450" cy="415" r="33" fill="#efe9d2" stroke="#192f3e" stroke-width="2"/><text x="450" y="426" text-anchor="middle" font-size="32">R</text>
+<text x="450" y="473" text-anchor="middle" font-size="18">EOR-1</text>
+<text x="48" y="749" text-anchor="start" font-size="16">EOR-1 — Emotional Output Regulator</text>
+<circle cx="728" cy="415" r="33" fill="#efe9d2" stroke="#192f3e" stroke-width="2"/><text x="728" y="426" text-anchor="middle" font-size="32">I</text>
+<text x="728" y="473" text-anchor="middle" font-size="18">MIS-1</text>
+<text x="48" y="773" text-anchor="start" font-size="16">MIS-1 — Manponium Injection Solenoid</text>
+<rect x="136" y="520" width="72" height="46" fill="#efe9d2" stroke="#192f3e" stroke-width="2"/><path d="M136 566l72 -46" stroke="#192f3e" stroke-width="2"/><text x="172" y="601" text-anchor="middle" font-size="18">MPN-R1</text>
+<text x="48" y="797" text-anchor="start" font-size="16">MPN-R1 — Manponitor Control Relay</text>
+<circle cx="450" cy="543" r="33" fill="#efe9d2" stroke="#192f3e" stroke-width="2"/><text x="450" y="554" text-anchor="middle" font-size="32">T</text>
+<text x="450" y="601" text-anchor="middle" font-size="18">SIT-1</text>
+<text x="48" y="821" text-anchor="start" font-size="16">SIT-1 — Service Interval Timer</text>
+<circle cx="728" cy="543" r="33" fill="#efe9d2" stroke="#192f3e" stroke-width="2"/><text x="728" y="554" text-anchor="middle" font-size="32">G</text>
+<text x="728" y="601" text-anchor="middle" font-size="18">GPD-1</text>
+<text x="48" y="845" text-anchor="start" font-size="16">GPD-1 — Garage Project Detector</text>
+<text x="512" y="653" text-anchor="start" font-size="16">Emergency whining shutdown</text>
+<text x="512" y="691" text-anchor="start" font-size="16">Notification dispatch module</text>
+<text x="512" y="729" text-anchor="start" font-size="16">Primary drive motor</text>
+<text x="512" y="767" text-anchor="start" font-size="16">Manponium injection assembly</text>
+<text x="48" y="905" text-anchor="start" font-size="16">01   Main supply: 480 VAC, three phase.</text>
+<text x="48" y="930" text-anchor="start" font-size="16">02   Rated emotional output: Industrial.</text>
+<text x="48" y="955" text-anchor="start" font-size="16">03   Maintain satisfactory lubrication.</text>
+<text x="48" y="980" text-anchor="start" font-size="16">04   Startup may result in increased productivity.</text>
+<text x="48" y="1005" text-anchor="start" font-size="16">05   Unauthorized squeaking prohibited.</text>
+<text x="48" y="1030" text-anchor="start" font-size="16">06   All emotional loads by others.</text>
+<text x="50" y="1083" text-anchor="start" font-size="22">NOT FOR FIELD WIRING</text>
+<text x="48" y="1126" text-anchor="start" font-size="16">Drawing number: MP480-E-001</text>
+<text x="48" y="1151" text-anchor="start" font-size="16">Approved by: Department of Manponization</text>
+<text x="590" y="1126" text-anchor="start" font-size="16">Revision: Original</text>
+<text x="590" y="1151" text-anchor="start" font-size="16">Date: 1983</text>
+</g></svg>
