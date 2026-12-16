@@ -2,163 +2,41 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#131313">
 <meta name="description" content="Why Manponium exists: humor, encouragement, faith, responsibility, and preventive maintenance for men.">
-<meta property="og:title" content="The squeaking is real. | Manponium">
+<meta property="og:title" content="About Manponium | Manponium">
 <meta property="og:description" content="Born on a Sunday. Built with humor. Made for good men who need a little encouragement too.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://manponium.com/about/">
 <link rel="canonical" href="https://manponium.com/about/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='19' fill='%23D9EF45'/%3E%3Cpath d='M18 78V22H33L50 50L67 22H82V78H67V47L50 72L33 47V78Z' fill='%23131313'/%3E%3C/svg%3E">
-<title>About — Manponium</title>
-<style>
-:root{color-scheme:dark;--bg:#131313;--panel:#242424;--lime:#d9ef45;--ink:#f5f5f0;--muted:#ababab;--line:#383838}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{width:min(100% - 48px,760px);margin-inline:auto}
-header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;flex-wrap:wrap}
-.brand{display:inline-flex;align-items:center;gap:10px;font-size:1.14rem;line-height:1.2;font-weight:900;letter-spacing:-.035em;text-decoration:none;color:var(--ink)}
-.mark{width:39px;height:39px;flex:none}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{font-size:.9rem;text-decoration:none;color:var(--muted)}
-nav a[aria-current="page"]{color:var(--lime);font-weight:700}
-a{color:var(--lime);text-underline-offset:3px;overflow-wrap:anywhere}
-a:hover{text-decoration:underline}
-a:focus-visible{outline:2px solid var(--lime);outline-offset:5px;border-radius:3px}
-main{padding-block:64px 72px}
-h1,h2,p{margin:0}
-h1{font-size:clamp(3rem,9vw,5.5rem);line-height:1;letter-spacing:-.06em;font-weight:900;max-width:690px;margin:0 0 23px}
-.lime{color:var(--lime)}
-.lede{font-size:clamp(1.15rem,3.1vw,1.35rem);line-height:1.6;color:var(--muted);max-width:640px}
-section{border-top:1px solid var(--line);margin-top:46px;padding-top:32px}
-h2{font-size:clamp(1.55rem,4vw,2.05rem);line-height:1.2;letter-spacing:-.035em;margin:0 0 18px}
-.copy{max-width:680px}
-.copy p+p{margin-top:14px}
-strong{font-weight:750}
-.statement{border-left:3px solid var(--lime);padding:5px 0 5px 20px;margin:26px 0;font-weight:800;font-size:1.38rem;line-height:1.35}
-.oils{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:23px 0 0}
-.oil{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
-.oil.recommended{border-color:var(--lime)}
-.grade{color:var(--lime);font-size:1.6rem;font-weight:850;letter-spacing:-.05em;line-height:1.2;margin:0 0 7px}
-.oil h3{font-size:1rem;margin:0 0 5px}
-.oil p{color:var(--muted);font-size:.89rem;line-height:1.5}
-.closing{margin-top:46px;padding:26px;background:var(--panel);border-radius:14px;border:1px solid var(--line)}
-.closing p{font-size:1.34rem;font-weight:800;line-height:1.4}
-.closing .tagline{font-size:1rem;color:var(--lime);font-weight:500;margin-top:10px}
-footer{border-top:1px solid var(--line);text-align:center;padding:26px 0 34px;color:var(--muted);font-size:.78rem}
-footer .spec{font:600 .71rem/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.07em}
-footer p{margin:6px 0}
-@media(max-width:560px){.wrap{width:calc(100% - 36px)}main{padding-block:45px 50px}.oils{grid-template-columns:1fr}.oil{padding:16px 18px}nav{gap:16px}section{margin-top:34px;padding-top:26px}.closing{padding:22px}}
-html{scroll-padding-top:24px}main{overflow-wrap:anywhere}
-summary{cursor:pointer;font-weight:750;padding:14px 0;color:var(--lime)}
-details{border-block-start:1px solid var(--line);margin-top:20px}
-dt,.stamp{font:bold .83rem/1.5 ui-monospace,monospace;color:var(--lime);letter-spacing:.06em}
-dd{margin:5px 0 20px}
-.jump{display:flex;flex-wrap:wrap;gap:8px 22px;margin:22px 0}
-.jump a,.discover{padding:10px 0;font-weight:650;text-underline-offset:5px}
-.discover{display:block;border-top:1px solid var(--line)}
-</style>
+<title>About Manponium | Manponium</title>
+<link rel="stylesheet" href="pages.css">
+<script>
+const pages = {"story": "story.html", "mission": "mission.html", "principles": "principles.html", "dictionary": "dictionary.html", "facility": "facility.html", "engine": "facility.html", "how": "mission.html#how"};
+function followLegacyLink() {
+  const fragment = location.hash.slice(1);
+  if (Object.prototype.hasOwnProperty.call(pages, fragment)) location.replace(pages[fragment]);
+}
+window.addEventListener('hashchange', followLegacyLink);
+window.addEventListener('pageshow', followLegacyLink);
+followLegacyLink();
+</script>
 </head>
 <body>
 <header><div class="wrap">
 <a href="../" class="brand" aria-label="Manponium home"><svg class="mark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="100" height="100" rx="19" fill="#D9EF45"/><path d="M18 78V22H33L50 50L67 22H82V78H67V47L50 72L33 47V78Z" fill="#131313"/></svg>MANPONIUM</a>
 <nav aria-label="Website navigation"><a href="../">Home</a><a href="./" aria-current="page">About</a><a href="../privacy.html">Privacy</a><a href="../support.html">Support</a></nav></div></header>
 <main class="wrap">
-<h1>The squeaking<br><span class="lime">is real.</span></h1>
-<p class="lede">Manponium was born out of laughter, but its purpose comes from somewhere genuine. Even good men need a little preventive maintenance.</p>
-<div class="jump"><a href="#story">The first 90 minutes</a><a href="#principles">Manponstitution</a><a href="#dictionary">Dictionary</a><a href="facility.html">Discover the driving engine →</a></div>
-<section aria-labelledby="mission">
-<h2 id="mission">Why we exist</h2>
-<div class="copy">
-<p>Men get tired. We carry responsibilities that often go unnoticed. We struggle, worry, lose momentum, and sometimes forget that we need encouragement too.</p>
-<p>Manponium isn't about pretending men are invincible. It's about laughing at our imperfections, encouraging one another, and finding the strength to keep going.</p>
-<p>We believe in men who are strong without being cruel, productive without neglecting their families, confident without being arrogant, and responsible without becoming bitter. Men who build things, keep their word, help their neighbors, love their families, and pick up their brothers when they're down. Men who have enough humility to ask for help when they need it.</p>
-<p>We believe that trusting God and taking responsibility for our actions belong together.</p>
-<p class="statement">Even good machinery needs maintenance. That's not a manufacturing defect.</p>
-<p>Sometimes all a man needs is a reminder that he's not alone, delivered with a little humor and absolutely no inspirational bullshit.</p>
-</div>
-</section>
-<section aria-labelledby="story">
-<h2 id="story">Born on a Sunday.</h2>
-<div class="copy">
-<p class="stamp">DECEMBER 13, 2026 · PACIFIC TIME</p>
-<p>On December 13, 2026, at 4:34 PM Pacific time, a conversation began about sending humorous encouragement to men.</p>
-<p>There was no business plan or market research. Just an idea, questionable humor, a founder working with AI coding tools, and an ongoing joke about motor oil.</p>
-<p>By 5:34 PM, the initial interface and core application functionality were complete.</p>
-<p>Approximately 90 minutes after the original idea, a functioning native iPhone application had been built and uploaded to Apple's TestFlight.</p>
-<p>This timeline is based on actual recorded conversation timestamps and the founder's reported upload time. The elapsed time is approximate, not marketing exaggeration.</p>
-<p>The application was originally named MANPON.</p>
-<p>On December 14, 2026, it officially became Manponium, and manponium.com was acquired.</p>
-<p>Somewhere along the way, the application acquired three oil viscosities, a pharmaceutical-style commercial script, an entire scientific discipline, and a Soviet industrial apparatus with an undocumented service history.</p>
-<p>And that's how Manponium was born.</p>
-<p>Factory filled with SAE 5W-20 full synthetic since December 13, 2026.</p><a class="discover" href="facility.html">Explore the МП-480 archives →</a>
-</div>
-</section>
-<section aria-labelledby="how">
-<h2 id="how">A little maintenance goes a long way.</h2>
-<div class="copy"><p>A Manpon is an individual dose of humorous encouragement. Set your preferred interval, choose your oil, and go about your day. Every so often, something unexpected shows up on your iPhone.</p><p>Sometimes it makes you laugh. Sometimes it makes you call a brother. Sometimes it reminds you that you're still in the game.</p></div>
-<div class="oils" aria-label="Available humor intensity levels">
-<article class="oil"><div class="grade">0W-20</div><h3>Mild</h3><p>Gentle humor and encouragement.</p></article>
-<article class="oil recommended"><div class="grade">5W-20</div><h3>Standard</h3><p>A balanced dose of encouragement and roasting. Factory default.</p></article>
-<article class="oil"><div class="grade">15W-40</div><h3>Heavy duty</h3><p>Industrial-strength humor. Questionable delivery. Good intentions.</p></article>
-</div>
-</section>
-<section aria-labelledby="principles">
-<h2 id="principles">The Manponstitution</h2>
-<div class="copy">
-<p>Make a man laugh. Remind him of his worth. Help him get back in there.</p>
-<p class="statement">Roast the behavior. Support the man.</p>
-<p>Preventive maintenance is not weakness. No brother gets left behind because of a neglected service interval. If you're tired, ask for help. If you're able, help another man.</p>
-<p>And the founder is entitled to the same maintenance as his customers.</p>
-</div>
-<details><summary>Read the ten founding articles</summary>
-<p>Established December 13, 2026.</p><dl>
-<dt>ARTICLE I</dt><dd>The squeaking is real.</dd>
-<dt>ARTICLE II</dt><dd>Preventive maintenance is not weakness.</dd>
-<dt>ARTICLE III</dt><dd>Roast the behavior. Support the man.</dd>
-<dt>ARTICLE IV</dt><dd>No brother gets left behind because of a neglected service interval.</dd>
-<dt>ARTICLE V</dt><dd>Humor is encouraged. Excessive whining is discouraged.</dd>
-<dt>ARTICLE VI</dt><dd>Even good men require oil.</dd>
-<dt>ARTICLE VII</dt><dd>If you are tired, ask for help.</dd>
-<dt>ARTICLE VIII</dt><dd>If you are able, help another man.</dd>
-<dt>ARTICLE IX</dt><dd>The world needs strong, capable, responsible men who make things better.</dd>
-<dt>ARTICLE X</dt><dd>Get back in there, tear.</dd>
-</dl><p>Ratified by the Department of Manponization.</p></details>
-</section>
-<section id="dictionary"><h2>Dictionary of Manponology</h2>
-<details><summary>Browse all 24 terms</summary><dl>
-<dt>MANPON</dt><dd>An individual dose of humorous encouragement.</dd>
-<dt>MANPONIUM</dt><dd>An entire environment dedicated to the preventive maintenance of men.</dd>
-<dt>MANPONIZER</dt><dd>An apparatus responsible for administering Manpons.</dd>
-<dt>MANPONIZATION</dt><dd>The process of restoring a man to satisfactory operating condition.</dd>
-<dt>MANPONIZATOR</dt><dd>Soviet-era industrial-grade Manponizer. Requires mandatory 480V three-phase power.</dd>
-<dt>MANPONATOR</dt><dd>Classified. Discontinued due to Skynet security concerns.</dd>
-<dt>MANPONITOR</dt><dd>The notification monitoring and scheduling system.</dd>
-<dt>MANPONOMETER</dt><dd>An instrument measuring administered Manpons and excessive emotional friction.</dd>
-<dt>MANPONOME</dt><dd>A device regulating preventive maintenance intervals.</dd>
-<dt>MANPONOLOGY</dt><dd>The scientific study of keeping good men operational.</dd>
-<dt>MANPONOLOGIST</dt><dd>A certified specialist in preventive male maintenance.</dd>
-<dt>MANPONISTRATE</dt><dd>To administer a Manpon to a fellow man.</dd>
-<dt>MANPONOMOUS</dt><dd>Operating independently at satisfactory emotional and mechanical capacity.</dd>
-<dt>MANPONOMICS</dt><dd>The economic impact of men finally getting shit done.</dd>
-<dt>MANPONIC</dt><dd>Exhibiting signs of satisfactory male operation.</dd>
-<dt>MANPONICILLIN</dt><dd>Emergency treatment for acute weak-sauce syndrome.</dd>
-<dt>MANPONSTITUTION</dt><dd>The founding principles of the brotherhood.</dd>
-<dt>MANPONETICS</dt><dd>The science of masculine rehabilitation.</dd>
-<dt>MANPONEX</dt><dd>Prescription-grade encouragement.</dd>
-<dt>MANPONOL</dt><dd>Over-the-counter emotional lubricant.</dd>
-<dt>MANPONUTRITION</dt><dd>Essential nutrients for underperforming men.</dd>
-<dt>MANPON INDUSTRIES</dt><dd>The industrial manufacturer responsible for Manponization equipment.</dd>
-<dt>DEPARTMENT OF LUBRICATION</dt><dd>The organization responsible for product testing and lubricant quality assurance.</dd>
-<dt>UNIVERSITY OF MANPONOLOGY</dt><dd>An institution of questionable accreditation offering advanced studies in preventive male maintenance.</dd>
-</dl></details>
-<a id="engine" class="discover" href="facility.html">Discover the driving engine →</a>
-</section>
-<div class="closing">
-<p>Get back in there, tear.<br>You got this.</p>
-<p class="tagline">Preventive maintenance for men.</p>
+<div class="hub"><a class="back" href="../">Home</a><h1>About Manponium</h1></div>
+<p class="lede">Preventive maintenance for men.</p>
+<div class="cards">
+<a class="card" href="story.html">Born on a Sunday</a>
+<a class="card" href="mission.html">The squeaking is real</a>
+<a class="card" href="principles.html">The Manponstitution</a>
+<a class="card" href="dictionary.html">Dictionary of Manponology</a>
+<a class="card" href="facility.html">Discover the driving engine</a>
 </div>
 </main>
 <footer><div class="wrap">

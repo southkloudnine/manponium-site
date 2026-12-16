@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 920" width="840" height="920" role="img" aria-labelledby="title">
+<title id="title">МП-480 · General arrangement · Side and fan end views</title>
+<rect width="840" height="920" fill="#efe9d2"/>
+<g stroke="#192f3e" fill="none" stroke-width="2">
+<rect x="17" y="17" width="806" height="886" stroke-width="4"/>
+<path d="M17 105H823M17 810H823M540 810V903"/>
+<path stroke-dasharray="16 5 2 5" stroke-width="1" d="M55 319H785M55 632H450M255 475V790"/>
+<rect x="112" y="412" width="618" height="24"/>
+<path d="M195 412L222 375H280L303 412ZM536 412L561 375H619L645 412Z"/>
+<rect x="175" y="226" width="451" height="165" rx="24"/>
+<rect x="200" y="214" width="401" height="188" rx="13"/>
+<rect x="626" y="236" width="70" height="146" rx="8"/>
+<path d="M175 248H151L130 276V347L151 370H175M130 300H69V334H130M328 214V198H426V214"/>
+<rect x="300" y="145" width="152" height="53" rx="4"/><path d="M300 158H452M452 174H524Q540 174 540 158V120M452 185H528Q552 185 552 159V120"/>
+<rect x="219" y="235" width="362" height="4" rx="2"/><rect x="219" y="246" width="362" height="4" rx="2"/><rect x="219" y="257" width="362" height="4" rx="2"/><rect x="219" y="268" width="362" height="4" rx="2"/><rect x="219" y="279" width="362" height="4" rx="2"/><rect x="219" y="290" width="362" height="4" rx="2"/><rect x="219" y="301" width="362" height="4" rx="2"/><rect x="219" y="312" width="362" height="4" rx="2"/><rect x="219" y="323" width="362" height="4" rx="2"/><rect x="219" y="334" width="362" height="4" rx="2"/><rect x="219" y="345" width="362" height="4" rx="2"/><rect x="219" y="356" width="362" height="4" rx="2"/><rect x="219" y="367" width="362" height="4" rx="2"/><rect x="219" y="378" width="362" height="4" rx="2"/><path d="M633 250h56"/><path d="M633 262h56"/><path d="M633 274h56"/><path d="M633 286h56"/><path d="M633 298h56"/><path d="M633 310h56"/><path d="M633 322h56"/><path d="M633 334h56"/><path d="M633 346h56"/><path d="M633 358h56"/><path d="M633 370h56"/><rect x="359" y="273" width="116" height="68" fill="#efe9d2"/>
+<path d="M369 288H465M369 300H465M369 312H465M369 324H465"/>
+<path d="M110 766H400V781H110ZM145 766L175 720M365 766L335 720M218 514V487H292V514"/>
+<circle cx="255" cy="632" r="10"/><circle cx="255" cy="632" r="21"/><circle cx="255" cy="632" r="32"/><circle cx="255" cy="632" r="43"/><circle cx="255" cy="632" r="54"/><circle cx="255" cy="632" r="65"/><circle cx="255" cy="632" r="76"/><circle cx="255" cy="632" r="87"/><circle cx="255" cy="632" r="98"/><circle cx="255" cy="632" r="109"/><circle cx="255" cy="632" r="120"/><path d="M255 610V512" transform="rotate(0 255 632)"/><path d="M255 610V512" transform="rotate(30 255 632)"/><path d="M255 610V512" transform="rotate(60 255 632)"/><path d="M255 610V512" transform="rotate(90 255 632)"/><path d="M255 610V512" transform="rotate(120 255 632)"/><path d="M255 610V512" transform="rotate(150 255 632)"/><path d="M255 610V512" transform="rotate(180 255 632)"/><path d="M255 610V512" transform="rotate(210 255 632)"/><path d="M255 610V512" transform="rotate(240 255 632)"/><path d="M255 610V512" transform="rotate(270 255 632)"/><path d="M255 610V512" transform="rotate(300 255 632)"/><path d="M255 610V512" transform="rotate(330 255 632)"/><path d="M265 150L328 177"/><circle cx="328" cy="177" r="3" fill="#192f3e"/><circle cx="265" cy="150" r="17" fill="#efe9d2"/><text x="265" y="156" text-anchor="middle" fill="#192f3e" stroke="none" font-family="monospace" font-size="18">1</text><path d="M595 150L542 240"/><circle cx="542" cy="240" r="3" fill="#192f3e"/><circle cx="595" cy="150" r="17" fill="#efe9d2"/><text x="595" y="156" text-anchor="middle" fill="#192f3e" stroke="none" font-family="monospace" font-size="18">2</text><path d="M470 461L419 321"/><circle cx="419" cy="321" r="3" fill="#192f3e"/><circle cx="470" cy="461" r="17" fill="#efe9d2"/><text x="470" y="467" text-anchor="middle" fill="#192f3e" stroke="none" font-family="monospace" font-size="18">3</text><path d="M458 562L338 600"/><circle cx="338" cy="600" r="3" fill="#192f3e"/><circle cx="458" cy="562" r="17" fill="#efe9d2"/><text x="458" y="568" text-anchor="middle" fill="#192f3e" stroke="none" font-family="monospace" font-size="18">4</text><path d="M770 453L692 423"/><circle cx="692" cy="423" r="3" fill="#192f3e"/><circle cx="770" cy="453" r="17" fill="#efe9d2"/><text x="770" y="459" text-anchor="middle" fill="#192f3e" stroke="none" font-family="monospace" font-size="18">5</text></g><g font-family="monospace" font-weight="bold" fill="#192f3e"><text x="42" y="57" font-size="27">МАНПОНИЗАТОР МП-480</text>
+<text x="42" y="88" font-size="19">GENERAL ARRANGEMENT</text>
+<text x="625" y="67" font-size="22">MP480-M-001</text>
+<text x="65" y="466" font-size="16">SIDE VIEW</text>
+<text x="42" y="510" font-size="16">FAN END</text>
+<text x="42" y="850" font-size="24">MANPON INDUSTRIES</text>
+<text x="42" y="882" font-size="17">DEPARTMENT OF MANPONIZATION</text>
+<text x="560" y="850" font-size="19">REFERENCE ONLY</text>
+<text x="560" y="880" font-size="19">NOT TO SCALE</text>
+<text x="490" y="565" font-size="17">01  Terminal box</text>
+<text x="490" y="607" font-size="17">02  Housing and cooling fins</text>
+<text x="490" y="649" font-size="17">03  Nameplate</text>
+<text x="490" y="691" font-size="17">04  Fan grille</text>
+<text x="490" y="733" font-size="17">05  Steel mounting base</text>
+</g></svg>

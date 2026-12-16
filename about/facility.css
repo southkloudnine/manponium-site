@@ -1,6 +1,7 @@
-body{--bg:#151812;--line:#414637;--lime:#efcb80}
-h1{font-size:clamp(1.65rem,6.9vw,3.94rem);letter-spacing:-.04em;line-height:1.1}
-.stamp{margin:36px 0 14px}
+main.wrap{--lime:#efcb80}
+body{--bg:#151812;--line:#414637}
+h1{font-size:clamp(1.65rem,6.9vw,2.5rem);letter-spacing:-.04em;line-height:1.1}
+.stamp{margin:6px 0 14px}
 .status{color:#c3f676;font:bold .87rem/1.55 monospace;letter-spacing:.075em;margin-top:14px}
 img{display:block;width:100%;height:auto;margin:16px auto 24px;border:1px solid var(--line)}
 .warning,.plate,.panel,.paper{padding:clamp(18px,4vw,36px);margin:18px 0;border-radius:5px}
@@ -21,3 +22,8 @@ img{display:block;width:100%;height:auto;margin:16px auto 24px;border:1px solid 
 .paper small{display:block;margin-top:15px}
 details .copy{padding:10px 0 20px}
 @media(min-width:540px){.plate dl,.panel dl{display:grid;grid-template-columns:1fr 1fr}.plate dd,.panel dd{margin:0;text-align:right;padding:9px 0;border-top:1px solid #1b150e55}.panel dd{border-color:#ffffff30}}
+
+.card{background:#292e25;border-color:#454a3b}
+.card:after{border-color:#d7b97c}
+img[src="mp480.jpg"]{max-width:560px;aspect-ratio:1;object-fit:cover;border-radius:8px}
+main>.back:last-child{margin-top:24px}

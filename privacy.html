@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#131313">
 <meta name="description" content="How Manponium handles app data, support correspondence and website privacy.">
 <link rel="canonical" href="https://manponium.com/privacy.html">
@@ -47,6 +47,10 @@ footer{border-top:1px solid var(--line);text-align:center;padding:26px 0 34px;co
 footer .spec{font:600 .71rem/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.07em}
 footer p{margin:6px 0}
 @media(max-width:440px){.wrap{width:calc(100% - 32px)}main{padding-block:36px 44px}}
+body{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+header a:hover{text-decoration:none;color:var(--lime)}
+.story-link,.story-link:hover{display:block;padding:14px;background:#242424;border-radius:14px;font-weight:600;color:#f5f5f0;text-decoration:none}
+.story-link:hover{outline:1px solid var(--lime)}
 </style>
 </head>
 <body>
